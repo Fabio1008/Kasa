@@ -3,6 +3,8 @@ import Error from './pages/Error404/error404';
 import About from './pages/about/About';
 import FicheLogement from './pages/FicheLogement/ficheLogement';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { HashRouter as Router } from 'react-router-dom';
+
 
 const router = createBrowserRouter([
 	{
