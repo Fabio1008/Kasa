@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Kasa/static/css/main.bc447e6b.css",
+    "main.js": "/Kasa/static/js/main.33f77bdf.js",
+    "static/media/about_cover.png": "/Kasa/static/media/about_cover.9438035cca5a38fcb06a.png",
+    "static/media/home_cover.png": "/Kasa/static/media/home_cover.84132b0f93bbeaa2fe46.png",
+    "index.html": "/Kasa/index.html",
+    "main.bc447e6b.css.map": "/Kasa/static/css/main.bc447e6b.css.map",
+    "main.33f77bdf.js.map": "/Kasa/static/js/main.33f77bdf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc447e6b.css",
+    "static/js/main.33f77bdf.js"
+  ]
+}
